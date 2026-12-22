@@ -47,7 +47,7 @@
 <!--START_SECTION:waka-->
 
 ```py
-From: 25 May 2023 - To: 19 December 2026
+From: 25 May 2023 - To: 20 December 2026
 
 Total Time: 2,998 hrs 40 mins
 
